@@ -1,0 +1,9 @@
+-- 2. Lógica Condicional: Crie um relatório de matrículas que mostre o ID_MATRICULA e uma nova coluna chamada STATUS . 
+ -- O status deve ser'Aprovado' se a NOTA_FINAL for maior ou igual a 7.0, e 'Reprovado' caso contrário.
+
+SELECT MATRICULAS.ID_ALUNO AS 'ID Aluno',
+	CASE WHEN MATRICULAS.NOTA_FINAL >= '7.0'
+	     THEN 'Aprovado'
+	     ELSE 'Reprovado'
+	END AS 'Status'
+FROM MATRICULAS
